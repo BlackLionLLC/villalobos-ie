@@ -34,14 +34,13 @@ header h1 {
 }
 
 header img {
-    max-width: 380px;   /* Controls horizontal size on desktop */
-    max-height: 130px;  /* Controls vertical height on desktop */
-    width: auto;
+    width: 100%;
+    max-width: 1100px; /* Matches your <main> container width; delete this line for full edge-to-edge */
     height: auto;
     display: block;
-    margin: 0 auto 15px auto; /* Centers image and adds space below */
-    object-fit: contain;
+    margin: 0 auto 15px auto;
 }
+
 
 nav {
     margin-top: 25px;
