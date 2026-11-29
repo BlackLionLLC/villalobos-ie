@@ -1,1 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial &amp; Industrial | Villalobos Import Export</title>
+    <link rel="icon" type="image/png" href="./favicon.png?v=3">
+    <meta name="description" content="B2B commercial and industrial equipment procurement by Villalobos Import Export—specializing in split-system HVAC units, facility hardware, and volume factory-direct sourcing.">
+    <meta name="keywords" content="Wholesale HVAC Systems, Split System Air Conditioners, Mini Split Wholesale, Commercial Equipment Procurement, Industrial Hardware Sourcing, Villalobos Import Export">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero {
+            padding: 65px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #161616 0%, #1c1c1c 100%);
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .page-hero h2 {
+            color: #fff;
+            font-size: 2.3rem;
+            max-width: 850px;
+            margin: 0 auto 18px auto;
+            line-height: 1.3;
+        }
+        .page-hero p {
+            font-size: 1.15rem;
+            color: #b3b3b3;
+            max-width: 760px;
+            margin: 0 auto 25px auto;
+            line-height: 1.6;
+        }
+        .section-heading {
+            text-align: center;
+            font-size: 1.9rem;
+            color: #d4af37;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+        .featured-division {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-left: 4px solid #d4af37;
+            border-radius: 6px;
+            padding: 35px;
+            margin-bottom: 45px;
+        }
+        .division-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .division-header h3 {
+            color: #d4af37;
+            font-size: 1.6rem;
+            margin: 0;
+        }
+        .status-badge {
+            background-color: #252525;
+            color: #d4af37;
+            border: 1px solid #d4af37;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .division-intro {
+            color: #cdcdcd;
+            font-size: 1.05rem;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        .spec-card {
+            background: #141414;
+            border: 1px solid #2a2a2a;
+            border-radius: 4px;
+            padding: 20px;
+        }
+        .spec-card h4 {
+            color: #ffffff;
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid #262626;
+            padding-bottom: 6px;
+        }
+        .spec-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .spec-card li {
+            color: #b3b3b3;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            padding-left: 14px;
+            position: relative;
+        }
+        .spec-card li::before {
+            content: "•";
+            color: #d4af37;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        .capability-card {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-radius: 6px;
+            padding: 25px;
+            transition: border-color 0.3s ease;
+        }
+        .capability-card:hover {
+            border-color: #d4af37;
+        }
+        .capability-card h3 {
+            color: #d4af37;
+            font-size: 1.3rem;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+        .capability-card p {
+            color: #b3b3b3;
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+        .cta-banner {
+            background: #1c1c1c;
+            border: 1px solid #d4af37;
+            border-radius: 6px;
+            padding: 35px 25px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .cta-banner h3 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+        .cta-banner p {
+            color: #b3b3b3;
+            max-width: 680px;
+            margin: 0 auto 22px auto;
+            font-size: 1rem;
+        }
+        .corporate-credentials {
+            background: #161616;
+            border-top: 1px solid #2a2a2a;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+            font-size: 0.95rem;
+        }
+        .credential-col h4 {
+            color: #d4af37;
+            margin-top: 0;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .credential-col p {
+            margin: 5px 0;
+            color: #b3b3b3;
+        }
+        @media (max-width: 768px) {
+            .page-hero h2 {
+                font-size: 1.8rem;
+            }
+            .featured-division {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Brand Banner -->
+    <header style="border-bottom: none; padding-bottom: 20px;">
+        <a href="index.html">
+            <img src="websiteheader.webp" alt="Villalobos Import Export" style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        </a>
+        <p style="color: #b3b3b3; font-style: italic; margin: 5px 0 0 0; font-size: 0.95rem;">
+            Connecting Global Markets with Direct-From-Source Origins
+        </p>
+        <p style="color: #d4af37; margin: 5px 0 0 0; font-size: 0.85rem; letter-spacing: 1px; font-weight: bold;">
+            Cross-Border B2B Procurement &bull; Global Freight &amp; Customs Logistics &bull; Direct-Source Supply Chains
+        </p>
+    </header>
+
+    <!-- Sticky Action Bar -->
+    <div class="sticky-bar">
+        <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
+            ☰ <span style="font-size: 0.95rem;">Menu</span>
+        </button>
+        <a href="https://wa.me" target="_blank" class="contact-link">Contact Us</a>
+    </div>
+
+    <!-- Expandable Navigation Drawer -->
+    <nav id="navDrawer" class="menu-drawer">
+        <a href="index.html">Home</a>
+        <a href="agricultural-commodities.html">Agricultural Commodities</a>
+        <a href="nearshoring.html">Cross-Border &amp; Nearshoring</a>
+        <a href="commercial-industrial.html" style="color: #d4af37;">Commercial &amp; Industrial</a>
+        <a href="logistics.html">Logistics Solutions</a>
+        <a href="inquire.html">Inquire</a>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h2>Commercial &amp; Industrial Equipment Sourcing</h2>
+        <p>
+            Factory-direct B2B procurement of commercial climate control systems, facility hardware, and custom-specified industrial equipment—engineered for contractors, regional distributors, and project developers.
+        </p>
+        <a href="https://wa.me" target="_blank" class="btn">Request Equipment Specs &amp; Pricing</a>
+    </section>
+
+    <main>
+        <!-- FEATURED DIVISION: HVAC SYSTEMS -->
+        <section style="margin-top: 30px;">
+            <div class="featured-division">
+                <div class="division-header">
+                    <h3>Split-System HVAC &amp; Climate Control Equipment</h3>
+                    <span class="status-badge">Wholesale &amp; Project Supply</span>
+                </div>
+                <p class="division-intro">
+                    Villalobos Import Export coordinates direct-from-manufacturer procurement of high-efficiency split-system air conditioning units and commercial climate control equipment. Built for HVAC contractors, builders, and regional wholesale distributors seeking reliable unit availability and volume pricing.
+                </p>
+
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <h4>Equipment Categories</h4>
+                        <ul>
+                            <li><strong>Ductless Mini-Split Systems:</strong> Single-zone and multi-zone inverter heat pump and cooling units for residential and light-commercial builds.</li>
+                            <li><strong>Commercial Split Systems:</strong> High-capacity condenser and air-handler pairings engineered for retail, office, and industrial facilities.</li>
+                        </ul>
+                    </div>
+
+                    <div class="spec-card">
+                        <h4>Technical &amp; Compliance Standards</h4>
+                        <ul>
+                            <li><strong>Regional Electrical Specs:</strong> Configured to North American voltage and frequency standards (115V / 208-230V, 60Hz).</li>
 
