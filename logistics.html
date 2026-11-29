@@ -1,1 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistics Solutions &amp; Trade Advisory | Villalobos Import Export</title>
+    <link rel="icon" type="image/png" href="./favicon.png?v=3">
+    <meta name="description" content="Standalone analytical trade advisory, USMCA regulatory compliance, and multi-modal cross-border freight execution across the Las Cruces, El Paso, and Ciudad Juárez corridor.">
+    <meta name="keywords" content="Cross-Border Trade Advisory, USMCA Compliance Consulting, Phytosanitary Regulatory Analysis, El Paso Juarez Freight Logistics, LTL FTL Ocean Cargo, Villalobos Import Export">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero {
+            padding: 65px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #161616 0%, #1c1c1c 100%);
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .page-hero h2 {
+            color: #fff;
+            font-size: 2.3rem;
+            max-width: 850px;
+            margin: 0 auto 18px auto;
+            line-height: 1.3;
+        }
+        .page-hero p {
+            font-size: 1.15rem;
+            color: #b3b3b3;
+            max-width: 780px;
+            margin: 0 auto 25px auto;
+            line-height: 1.6;
+        }
+        .track-section {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-left: 4px solid #d4af37;
+            border-radius: 6px;
+            padding: 35px;
+            margin-bottom: 45px;
+        }
+        .track-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .track-header h3 {
+            color: #d4af37;
+            font-size: 1.55rem;
+            margin: 0;
+        }
+        .track-badge {
+            background-color: #252525;
+            color: #d4af37;
+            border: 1px solid #d4af37;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .track-intro {
+            color: #cdcdcd;
+            font-size: 1.05rem;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        .service-card {
+            background: #141414;
+            border: 1px solid #2a2a2a;
+            border-radius: 4px;
+            padding: 22px;
+            transition: border-color 0.3s ease;
+        }
+        .service-card:hover {
+            border-color: #d4af37;
+        }
+        .service-card h4 {
+            color: #ffffff;
+            font-size: 1.08rem;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #262626;
+            padding-bottom: 8px;
+        }
+        .service-card p {
+            color: #b3b3b3;
+            font-size: 0.95rem;
+            margin: 0;
+            line-height: 1.55;
+        }
+        .engagement-box {
+            background: #161616;
+            border: 1px dashed #3a3a3a;
+            border-radius: 6px;
+            padding: 25px 30px;
+            text-align: center;
+            margin-bottom: 45px;
+        }
+        .engagement-box h4 {
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-size: 1rem;
+        }
+        .engagement-box p {
+            color: #b3b3b3;
+            font-size: 0.98rem;
+            max-width: 780px;
+            margin: 0 auto;
+        }
+        .channels-panel {
+            background: #1c1c1c;
+            border: 1px solid #d4af37;
+            border-radius: 6px;
+            padding: 35px 25px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .channels-panel h3 {
+            color: #ffffff;
+            font-size: 1.45rem;
+            margin-bottom: 10px;
+        }
+        .channels-panel p {
+            color: #b3b3b3;
+            max-width: 680px;
+            margin: 0 auto 22px auto;
+            font-size: 0.98rem;
+        }
+        .social-links-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .social-btn {
+            display: inline-block;
+            background-color: #141414;
+            color: #ffffff;
+            border: 1px solid #3a3a3a;
+            padding: 10px 22px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+        .social-btn:hover {
+            border-color: #d4af37;
+            color: #d4af37;
+        }
+        .corporate-credentials {
+            background: #161616;
+            border-top: 1px solid #2a2a2a;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+            font-size: 0.95rem;
+        }
+        .credential-col h4 {
+            color: #d4af37;
+            margin-top: 0;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .credential-col p {
+            margin: 5px 0;
+            color: #b3b3b3;
+        }
+        @media (max-width: 768px) {
+            .page-hero h2 {
+                font-size: 1.8rem;
+            }
+            .track-section {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Brand Banner -->
+    <header style="border-bottom: none; padding-bottom: 20px;">
+        <a href="index.html">
+            <img src="websiteheader.webp" alt="Villalobos Import Export" style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        </a>
+        <p style="color: #b3b3b3; font-style: italic; margin: 5px 0 0 0; font-size: 0.95rem;">
+            Connecting Global Markets with Direct-From-Source Origins
+        </p>
+        <p style="color: #d4af37; margin: 5px 0 0 0; font-size: 0.85rem; letter-spacing: 1px; font-weight: bold;">
+            Cross-Border B2B Procurement &bull; Global Freight &amp; Customs Logistics &bull; Direct-Source Supply Chains
+        </p>
+    </header>
+
+    <!-- Sticky Action Bar -->
+    <div class="sticky-bar">
+        <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
+            ☰ <span style="font-size: 0.95rem;">Menu</span>
+        </button>
+        <a href="https://wa.me" target="_blank" class="contact-link">Contact Us</a>
+    </div>
+
+    <!-- Expandable Navigation Drawer -->
+    <nav id="navDrawer" class="menu-drawer">
+        <a href="index.html">Home</a>
+        <a href="agricultural-commodities.html">Agricultural Commodities</a>
+        <a href="nearshoring.html">Cross-Border &amp; Nearshoring</a>
+        <a href="commercial-industrial.html">Commercial &amp; Industrial</a>
+        <a href="logistics.html" style="color: #d4af37;">Logistics Solutions</a>
+        <a href="inquire.html">Inquire</a>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h2>Logistics Solutions &amp; Analytical Trade Advisory</h2>
+        <p>
+            Distinct B2B service tracks separating high-level regulatory and supply chain analysis from physical freight execution—available independently on a consulting basis or integrated with active procurement.
+        </p>
+        <a href="https://wa.me" target="_blank" class="btn">Initiate Logistics or Advisory Inquiry</a>
+    </section>
+
+    <main>
+        <!-- TRACK A: ANALYTICAL TRADE & REGULATORY ADVISORY -->
+        <section class="track-section" style="margin-top: 30px;">
+            <div class="track-header">
+                <h3>Track A: Analytical Trade Advisory &amp; Regulatory Compliance</h3>
+                <span class="track-badge">Standalone Consulting Service</span>
+            </div>
+            <p class="track-intro">
+                Designed for commercial buyers, agribusinesses, and cross-border operators requiring rigorous analytical guidance before moving capital or cargo. Services are structured as standalone advisory engagements focused on regulatory architecture, tariff risk, and corridor feasibility.
+            </p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>Regulatory &amp; Phytosanitary Architecture</h4>
+                    <p>
+                        Analytical structuring of USDA/FDA agricultural import-export compliance, phytosanitary certification protocols, and origin traceability frameworks to prevent border holds and port rejections.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h4>USMCA, Tariff &amp; Trade-Framework Analysis</h4>
+                    <p>
+                        Detailed evaluation of Harmonized Tariff Schedule (HTS) classifications, USMCA rules of origin, cross-border commercial risk, and institutional compliance alignment.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Supply Chain Feasibility &amp; Corridor Risk</h4>
+                    <p>
 
