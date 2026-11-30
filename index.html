@@ -112,12 +112,15 @@
         </p>
     </header>
 
-    <!-- Sticky Action Bar (Locks to top of screen on scroll) -->
+    <!-- Sticky Action Bar -->
     <div class="sticky-bar">
         <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
-            &#9776; <span style="font-size: 0.95rem;">Menu</span>
+            ☰ <span style="font-size: 0.95rem;">Menu</span>
         </button>
-        <a href="https://wa.me/15752709065" target="_blank" class="contact-link">Contact Us</a>
+        <div style="display: flex; gap: 8px; align-items: center;">
+            <a href="sms:+15752709065?body=Hello%20Villalobos%20Import%20Export%2C%20I%20would%20like%20to%20inquire%20about%3A%20" class="contact-link" style="background-color: transparent; color: #d4af37; border: 1px solid #d4af37; padding: 7px 14px;">Text (SMS)</a>
+            <a href="https://wa.me/15752709065" target="_blank" class="contact-link" style="padding: 8px 14px;">Contact Us</a>
+        </div>
     </div>
 
     <!-- Expandable Navigation Drawer -->
